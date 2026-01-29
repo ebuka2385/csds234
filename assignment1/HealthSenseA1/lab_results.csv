@@ -1,0 +1,14 @@
+lab_id,user_id,test_name,value,unit,test_date
+3001,2,BloodPressureSys,145.0,mmHg,2026-01-12
+3002,2,BloodPressureDia,92.0,mmHg,2026-01-12
+3003,3,Glucose,180.0,mg/dL,2026-01-15
+3004,1,Glucose,98.0,mg/dL,2026-01-10
+3005,6,SleepHours,4.5,hours,2026-01-22
+3006,7,Troponin,0.01,ng/mL,2026-01-23
+3007,9,BloodPressureSys,155.0,mmHg,2026-02-08
+3008,9,BloodPressureDia,95.0,mmHg,2026-02-08
+3009,5,BMI,33.2,kg/m^2,2026-01-20
+3010,10,Glucose,110.0,mg/dL,2026-02-10
+3011,8,SleepHours,5.5,hours,2026-02-12
+3012,4,Temperature,100.4,F,2026-01-18
+3013,7,HeartRate,96.0,bpm,2026-01-23

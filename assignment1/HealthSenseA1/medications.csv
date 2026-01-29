@@ -1,0 +1,11 @@
+med_id,user_id,drug_name,dose,start_date
+2001,2,Lisinopril,10 mg,2026-01-12
+2002,3,Metformin,500 mg,2026-01-15
+2003,1,Ibuprofen,200 mg,2026-01-10
+2004,6,Melatonin,3 mg,2026-01-22
+2005,7,Omeprazole,20 mg,2026-01-23
+2006,9,Lisinopril,5 mg,2026-02-08
+2007,10,Ibuprofen,200 mg,2026-02-10
+2008,5,Orlistat,120 mg,2026-01-20
+2009,8,Sertraline,50 mg,2026-02-12
+2010,4,Acetaminophen,500 mg,2026-01-18

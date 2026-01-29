@@ -1,0 +1,13 @@
+visit_id,user_id,visit_date,provider
+101,1,2026-01-10,Dr. Smith
+102,2,2026-01-12,Dr. Patel
+103,3,2026-01-15,Dr. Gomez
+104,4,2026-01-18,Dr. Smith
+105,5,2026-01-20,Dr. Patel
+106,6,2026-01-22,Dr. Ahmed
+107,7,2026-01-23,Dr. Gomez
+108,2,2026-02-02,Dr. Patel
+109,1,2026-02-05,Dr. Smith
+110,9,2026-02-08,Dr. Ahmed
+111,10,2026-02-10,Dr. Patel
+112,8,2026-02-12,Dr. Smith

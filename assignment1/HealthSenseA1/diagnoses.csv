@@ -1,0 +1,13 @@
+diag_id,visit_id,code,description
+1001,101,R53,Fatigue
+1002,101,R51,Headache
+1003,102,I10,Hypertension
+1004,103,E11,Type 2 diabetes
+1005,104,J06,Common cold
+1006,105,E66,Obesity
+1007,106,G47,Sleep disorder
+1008,107,R07,Chest pain
+1009,108,I10,Hypertension
+1010,110,I10,Hypertension
+1011,111,R53,Fatigue
+1012,112,F41,Anxiety
